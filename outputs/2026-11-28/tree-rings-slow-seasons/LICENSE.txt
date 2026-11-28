@@ -1,0 +1,15 @@
+Background music / 배경음악
+- Work: Frédéric Chopin, Prelude in E major, Op. 28 No. 9 ("Vision", Largo) (1838–39)
+  — composition in the public domain (composer d. 1849)
+- Performance: Jeannette Fang (piano; creator/artist tag in archive.org file metadata),
+  from "Musopen - The Complete Works of Frédéric Chopin (FLAC)"
+  — released by Musopen under CC0 1.0 Universal (public domain dedication)
+  (note: the file's embedded title tag reads "Prelude op. 28 no. 18", but the file name is "No. 9 'Vision'" and the audio
+   was checked to be No. 9 — E major, slow Largo, 1:17 long)
+- Source (collection page): https://archive.org/details/musopen-chopin-complete-works-flac
+  (item metadata licenseurl: https://creativecommons.org/publicdomain/zero/1.0/)
+- Audio file: https://archive.org/download/musopen-chopin-complete-works-flac/Preludes%2C%20Op.%2028%20-%20No.%209%20%27Vision%27.mp3
+- Used excerpt: from 0.35 s for 24.2 s (the opening; leading silence removed), 0.3 s fade-in, 3 s fade-out, loudness normalised to -18 LUFS.
+- License: CC0 1.0 (recording) + public domain (composition) -> commercial use allowed, no attribution required.
+  Courtesy credit: "Music: Musopen / Jeannette Fang (CC0), via Internet Archive".
+- Checked: 2026-11-28 (archive.org item metadata API: licenseurl = CC0 1.0; file creator = Jeannette Fang, composer = Frédéric Chopin)
