@@ -1208,5 +1208,21 @@
    "outputs/2026-12-01/one-step-in-the-fog/frame_4.jpg",
    "outputs/2026-12-01/one-step-in-the-fog/frame_5.jpg"
   ]
+ },
+ {
+  "id": "2026-12-03-mismatched-gloves",
+  "title": "다 갖추지 않아도, 손은 충분히 따뜻하다 (리뷰용)",
+  "note": "장갑 한 짝을 잃어버렸다. 짝이 안 맞는 장갑을 끼고 나선다. 다 갖추지 않아도, 손은 충분히 따뜻하다.",
+  "time": "2026-12-03T13:39:12",
+  "files": [
+   "outputs/2026-12-03/mismatched-gloves/다 갖추지 않아도, 손은 충분히 따뜻하다_1080x1920.mp4",
+   "outputs/2026-12-03/mismatched-gloves/LICENSE.txt",
+   "outputs/2026-12-03/mismatched-gloves/frame_0.jpg",
+   "outputs/2026-12-03/mismatched-gloves/frame_1.jpg",
+   "outputs/2026-12-03/mismatched-gloves/frame_2.jpg",
+   "outputs/2026-12-03/mismatched-gloves/frame_3.jpg",
+   "outputs/2026-12-03/mismatched-gloves/frame_4.jpg",
+   "outputs/2026-12-03/mismatched-gloves/frame_5.jpg"
+  ]
  }
 ]
