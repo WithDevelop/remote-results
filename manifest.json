@@ -1224,5 +1224,21 @@
    "outputs/2026-12-03/mismatched-gloves/frame_4.jpg",
    "outputs/2026-12-03/mismatched-gloves/frame_5.jpg"
   ]
+ },
+ {
+  "id": "2026-12-05-still-shining-tree",
+  "title": "나는 여전히 빛나고 있다 (리뷰용)",
+  "note": "트리 전구 몇 개가 꺼져 있어도 트리는 반짝인다. 다 해내지 못한 한 해였어도, 나는 여전히 빛나고 있다.",
+  "time": "2026-12-05T23:16:39",
+  "files": [
+   "outputs/2026-12-05/still-shining-tree/나는 여전히 빛나고 있다_1080x1920.mp4",
+   "outputs/2026-12-05/still-shining-tree/LICENSE.txt",
+   "outputs/2026-12-05/still-shining-tree/frame_0.jpg",
+   "outputs/2026-12-05/still-shining-tree/frame_1.jpg",
+   "outputs/2026-12-05/still-shining-tree/frame_2.jpg",
+   "outputs/2026-12-05/still-shining-tree/frame_3.jpg",
+   "outputs/2026-12-05/still-shining-tree/frame_4.jpg",
+   "outputs/2026-12-05/still-shining-tree/frame_5.jpg"
+  ]
  }
 ]
