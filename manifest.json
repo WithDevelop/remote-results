@@ -1336,5 +1336,21 @@
    "outputs/2026-12-12/walk-the-snow-walk-the-rain/frame_4.jpg",
    "outputs/2026-12-12/walk-the-snow-walk-the-rain/frame_5.jpg"
   ]
+ },
+ {
+  "id": "2026-12-13-foggy-glasses-clear-soon",
+  "title": "곧 맑아진다 (리뷰용)",
+  "note": "따뜻한 가게에 들어서자 안경이 하얗게 흐려진다. 잠깐 아무것도 안 보여도 괜찮다. 곧 맑아진다.",
+  "time": "2026-12-13T19:25:40",
+  "files": [
+   "outputs/2026-12-13/foggy-glasses-clear-soon/곧 맑아진다_1080x1920.mp4",
+   "outputs/2026-12-13/foggy-glasses-clear-soon/LICENSE.txt",
+   "outputs/2026-12-13/foggy-glasses-clear-soon/frame_0.jpg",
+   "outputs/2026-12-13/foggy-glasses-clear-soon/frame_1.jpg",
+   "outputs/2026-12-13/foggy-glasses-clear-soon/frame_2.jpg",
+   "outputs/2026-12-13/foggy-glasses-clear-soon/frame_3.jpg",
+   "outputs/2026-12-13/foggy-glasses-clear-soon/frame_4.jpg",
+   "outputs/2026-12-13/foggy-glasses-clear-soon/frame_5.jpg"
+  ]
  }
 ]
