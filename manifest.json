@@ -1384,5 +1384,14 @@
    "outputs/2026-12-16/snow-cross-section/frame_4.jpg",
    "outputs/2026-12-16/snow-cross-section/frame_5.jpg"
   ]
+ },
+ {
+  "id": "2026-12-17-openai-skydive-report",
+  "title": "OpenAI Skydive 사실 확인 보고서 (3쪽)",
+  "note": "2026-12-14 OpenAI 발표 원문·도움말 센터·시스템 카드를 직접 확인해 작성. AI 팀(Claude·안티그래비티·코덱스) 첫 작업.",
+  "time": "2026-12-17T16:09:54",
+  "files": [
+   "outputs/2026-12-17/openai-skydive-report/OpenAI_Skydive_보고서.pdf"
+  ]
  }
 ]
