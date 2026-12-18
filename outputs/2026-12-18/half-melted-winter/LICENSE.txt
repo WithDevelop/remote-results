@@ -1,0 +1,14 @@
+Background music / 배경음악 — 「겨울이 반쯤 녹는다」 (half-melted-winter)
+
+- Work: Frédéric Chopin, Mazurka in E minor, Op. 17 No. 2 (1832–33)
+  — composition in the public domain (composer d. 1849)
+- Performance: Cristoph Zbinden (piano; artist tag in the file), from "Musopen - The Complete Works of Frédéric Chopin (FLAC)"
+- Source (collection page): https://archive.org/details/musopen-chopin-complete-works-flac
+- Audio file: https://archive.org/download/musopen-chopin-complete-works-flac/Mazurka%20in%20E%20minor%2C%20Op.%2017%2C%20no.%202.mp3
+- License: CC0 1.0 Universal (Public Domain Dedication) — https://creativecommons.org/publicdomain/zero/1.0/
+  Free for commercial use, no attribution required.
+- Checked: 2026-12-18 (archive.org metadata API: licenseurl = https://creativecommons.org/publicdomain/zero/1.0/;
+  file tags: title = "Mazurka in E minor, Op. 17, no. 2", artist = Cristoph Zbinden,
+  album = The Complete Works of Frédéric Chopin)
+- Use in this video: 24 s from 2.1 s (the opening of the piece), 0.3 s fade-in, 3 s fade-out,
+  loudness normalised to -18 LUFS integrated
