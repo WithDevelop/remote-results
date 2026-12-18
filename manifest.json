@@ -1393,5 +1393,21 @@
   "files": [
    "outputs/2026-12-17/openai-skydive-report/OpenAI_Skydive_보고서.pdf"
   ]
+ },
+ {
+  "id": "2026-12-18-frozen-seed-summer-bloom",
+  "title": "그토록 달콤할 수 있을까 (리뷰용)",
+  "note": "겨울의 추위가 없다면, 여름의 따스함이 그토록 달콤할 수 있을까.",
+  "time": "2026-12-18T14:58:04",
+  "files": [
+   "outputs/2026-12-18/frozen-seed-summer-bloom/그토록 달콤할 수 있을까_1080x1920.mp4",
+   "outputs/2026-12-18/frozen-seed-summer-bloom/LICENSE.txt",
+   "outputs/2026-12-18/frozen-seed-summer-bloom/frame_0.jpg",
+   "outputs/2026-12-18/frozen-seed-summer-bloom/frame_1.jpg",
+   "outputs/2026-12-18/frozen-seed-summer-bloom/frame_2.jpg",
+   "outputs/2026-12-18/frozen-seed-summer-bloom/frame_3.jpg",
+   "outputs/2026-12-18/frozen-seed-summer-bloom/frame_4.jpg",
+   "outputs/2026-12-18/frozen-seed-summer-bloom/frame_5.jpg"
+  ]
  }
 ]
